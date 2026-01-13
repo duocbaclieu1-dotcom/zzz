@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cô Quyến – Những điều dịu dàng</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&family=Patrick+Hand&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Quicksand', sans-serif;
+      background: linear-gradient(#fff8f0, #f2e6d8);
+      color: #4a3f35;
+      overflow-x: hidden;
+    }
+
+    header {
+      padding: 100px 20px 80px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header h1 {
+      font-family: 'Patrick Hand', cursive;
+      font-size: 3rem;
+      margin-bottom: 12px;
+    }
+
+    header p {
+      max-width: 600px;
+      margin: auto;
+      font-style: italic;
+      line-height: 1.7;
+    }
+
+    /* FALLING EMOJIS */
+    .float {
+      position: fixed;
+      top: -60px;
+      font-size: 26px;
+      opacity: 0.7;
+      pointer-events: none;
+      animation: fall linear infinite;
+      z-index: 2;
+    }
+
+    @keyframes fall {
+      from {
+        transform: translateY(-80px) rotate(0deg);
+      }
+      to {
+        transform: translateY(110vh) rotate(360deg);
+      }
+    }
+      to { transform: translateY(-120px); }
+    }
+
+    section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 80px 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 40px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .card {
+      background: #fffdf9;
+      border-radius: 22px;
+      padding: 26px;
+      box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px) rotate(-0.3deg);
+      box-shadow: 0 20px 36px rgba(0,0,0,0.12);
+    }
+
+    .card h2 {
+      font-family: 'Patrick Hand', cursive;
+      font-size: 1.6rem;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      font-size: 1rem;
+      line-height: 1.75;
+    }
+
+    .photo {
+      background: #f6efe6;
+      border-radius: 18px;
+      height: 550px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-style: italic;
+      color: #8a7a6a;
+      overflow: hidden;
+    }
+
+    .photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .letter {
+      max-width: 760px;
+      margin: 100px auto 120px;
+      background: #fffaf4;
+      padding: 40px;
+      border-radius: 28px;
+      box-shadow: 0 18px 40px rgba(0,0,0,0.1);
+      font-size: 1.05rem;
+      line-height: 1.9;
+      position: relative;
+      z-index: 1;
+    }
+
+    .letter::after {
+      content: '🎀';
+      position: absolute;
+      right: 26px;
+      bottom: -22px;
+      font-size: 30px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 80px 20px 100px;
+      font-style: italic;
+      color: #7b6b5c;
+      position: relative;
+      z-index: 1;
+    }
+  </style>
+</head>
+<body>
+
+<!-- FALLING EMOJIS -->
+<div class="float" style="left:6%; animation-duration:22s">💗</div>
+<div class="float" style="left:14%; animation-duration:26s">🎀</div>
+<div class="float" style="left:25%; animation-duration:20s">📘</div>
+<div class="float" style="left:38%; animation-duration:28s">🌸</div>
+<div class="float" style="left:50%; animation-duration:24s">💗</div>
+<div class="float" style="left:62%; animation-duration:30s">🎀</div>
+<div class="float" style="left:74%; animation-duration:23s">📘</div>
+<div class="float" style="left:86%; animation-duration:27s">🌸</div>
+<div class="float" style="left:62%; animation-duration:30s">🎀</div>
+<div class="float" style="left:74%; animation-duration:23s">📘</div>
+<div class="float" style="left:86%; animation-duration:27s">🌸</div>
+<div class="float" style="left:62%; animation-duration:30s">🎀</div>
+<div class="float" style="left:74%; animation-duration:23s">📘</div>
+<div class="float" style="left:86%; animation-duration:27s">🌸</div>
+<div class="float" style="left:62%; animation-duration:30s">🎀</div>
+<div class="float" style="left:74%; animation-duration:23s">📘</div>
+<div class="float" style="left:86%; animation-duration:27s">🌸</div>
+
+<header>
+  <h1>"Mẹ" Quyến</h1>
+  <p>
+    Có những người thầy, người cô không chỉ đến để dạy một môn học,
+    mà ở lại rất lâu trong ký ức – bằng sự dịu dàng và chân thành.
+  </p>
+</header>
+
+<section>
+  <div class="card">
+    <h2>Người kể chuyện</h2>
+    <p>
+      Những câu chuyện cô kể đôi khi khiến cả lớp bật cười,
+      nhưng khi tiếng cười lắng xuống, chúng em nhận ra mình vừa học được
+      một điều rất thật về cách sống, cách làm người.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Móc len thần sầu!!</h2>
+    <p>
+      Từ đôi bàn tay khéo léo của cô, từng cuộn len nhỏ trở thành
+      cây bông, quả bóng chuyền hay một món quà xinh xắn.
+      Có lẽ ngoài việc giỏi dạy học, cô còn là một nghệ nhân siêu việt.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Một người mẹ thầm lặng</h2>
+    <p>
+      Cô không hỏi nhiều, cũng không nói quá to,
+      nhưng luôn biết lúc nào chúng em cần được lắng nghe,
+      và lúc nào cần một lời nhắc rất nhẹ.
+    </p>
+  </div>
+
+  <div class="photo"><img src="https://scontent.fvca1-4.fna.fbcdn.net/v/t1.15752-9/611129573_1231328922255366_4698497457535662307_n.jpg?stp=dst-jpg_p480x480_tt6&_nc_cat=109&ccb=1-7&_nc_sid=0024fc&_nc_eui2=AeEDnk_ExjXP3MO-eJ5kieYizm0QPWgtt2LObRA9aC23YlPufMkXhIwx1MVYeIpOhWC56LZqnRuXHHel1GbpTwne&_nc_ohc=LL5lP1_wHXQQ7kNvwHY16oi&_nc_oc=Adm8lSZiFnGQQgp5XSuG3wa1bnVuJOeeWG6DAko2i1Bm8YvmO4vmfq5nJnzfWdDePE0&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.fvca1-4.fna&oh=03_Q7cD4QHN3zD7jogBOyrY4sEJnduhHeHHcqYV6HOpcL21iDgdpg&oe=698DCAA1">
+  </div>
+</section>
+
+<div class="letter">
+  <p>
+    Gửi cô Quyến,<br><br>
+    Có thể sau này, chúng con sẽ đi qua rất nhiều lớp học khác,
+    gặp thêm nhiều thầy cô khác,
+    nhưng cảm giác được cô quan tâm như một người mẹ
+    thì chắc chỉ có một lần trong đời.<br><br>
+    Cảm ơn cô vì đã ở đó,
+    vào những năm tháng chúng em còn vụng về và non nớt nhất.
+  </p>
+</div>
+
+<footer>
+  Một góc ký ức nhỏ – dành riêng cho cô.
+</footer>
+
+</body>
+</html>
